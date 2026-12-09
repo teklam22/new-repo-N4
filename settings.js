@@ -1,5 +1,5 @@
 const settings = {
- appleName:"LocalApp",
+ appName:"TeamApp",
  port:8080,
  theme:"dark"
 };
