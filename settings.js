@@ -1,5 +1,6 @@
 const settings = {
- appName::LocalApp",
+ appName:"LocalApp",
  port:8080,
- theme:"dark"
+ theme:"dark",
+ debugMode;true
 };
