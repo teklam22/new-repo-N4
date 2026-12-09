@@ -1,5 +1,5 @@
 const settings = {
- appleName: "MyApp",
- port:3000,
- theme: "light"
-;
+ appleName:"myApp", 
+ port:8080, 
+ theme:"light"
+}
